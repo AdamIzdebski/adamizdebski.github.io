@@ -94,6 +94,11 @@
               {%- endif -%}
               {%- endif -%}
               {% endfor -%}
+              {%- if site.linkedin_username %}
+              <li class="nav-item">
+                <a class="nav-link" href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener noreferrer">linkedin</a>
+              </li>
+              {%- endif %}
               {%- if site.enable_darkmode %}
 
               <!-- Toogle theme mode -->
