@@ -7,11 +7,12 @@ first_name: Adam
 middle_name: 
 last_name: Izdebski
 email: adam.izdebski1@gmail.com
-description: Adam Izdebski, Health AI Fellow at Helmholtz Munich. Machine learning for phenotypic drug discovery, generative molecular design and peptide design.
+seo_tagline: AI for Drug Discovery | Helmholtz Munich
+description: Adam Izdebski is an AI researcher and Health AI Fellow at Helmholtz Munich, developing AI for phenotypic drug discovery, antimicrobial peptides and antifibrotic therapeutics.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Adam Izdebski, Helmholtz Munich, AI for drug discovery, phenotypic drug discovery, generative molecular design, chemical language models, joint generative-predictive models, antimicrobial peptides, machine learning
+keywords: Adam Izdebski, Adam Izdebski AI, AI for drug discovery, Helmholtz Munich, Health AI Fellow, phenotypic drug discovery, generative molecular design, antimicrobial peptides, antifibrotic therapeutics, DermaRevive, machine learning
 lang: en
 icon: 🧬
 
@@ -228,6 +229,11 @@ plugins:
 defaults:
   - scope:
       path: "assets"
+    values:
+      sitemap: false
+  - scope:
+      path: ""
+      type: news
     values:
       sitemap: false
 
