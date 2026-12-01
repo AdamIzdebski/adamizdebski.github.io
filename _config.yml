@@ -7,11 +7,11 @@ first_name: Adam
 middle_name: 
 last_name: Izdebski
 email: adam.izdebski1@gmail.com
-description:
+description: Adam Izdebski, Health AI Fellow at Helmholtz Munich. Machine learning for phenotypic drug discovery, generative molecular design and peptide design.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: izdebski, joint modeling, generative modeling, joint transformers, de novo drug design
+keywords: Adam Izdebski, Helmholtz Munich, AI for drug discovery, phenotypic drug discovery, generative molecular design, chemical language models, joint generative-predictive models, antimicrobial peptides, machine learning
 lang: en
 icon: 🧬
 
@@ -56,24 +56,24 @@ max_width: 800px
 # Open Graph & Schema.org
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true
+serve_schema_org: true
+og_image: https://adamizdebski.github.io/assets/img/prof_pic.jpg
 
 # -----------------------------------------------------------------------------
 # Social integration
 # -----------------------------------------------------------------------------
 
-github_username: https://github.com/AdamIzdebski
+github_username: AdamIzdebski
 gitlab_username: # your GitLab user name
 twitter_username: # your Twitter handle
 mastodon_username: # your mastodon instance+username in the format instance.tld/@username
-linkedin_username: https://www.linkedin.com/in/adam-izdebski/
+linkedin_username: adam-izdebski
 telegram_username: # your Telegram user name
-scholar_userid: https://scholar.google.com/citations?user=3zY8eccAAAAJ&hl=en
+scholar_userid: 3zY8eccAAAAJ
 semanticscholar_id: # your Semantic Scholar ID
 whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
-orcid_id: # your ORCID ID
+orcid_id: 0000-0003-3185-7173
 medium_username: # your Medium username
 quora_username: # your Quora username
 publons_id: # your ID on Publons
@@ -144,15 +144,13 @@ giscus:
   lang: en
 
 # Disqus comments (DEPRECATED)
-disqus_shortname: al-folio # put your disqus shortname
+disqus_shortname: 
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # External sources.
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
+external_sources: []
 
 # -----------------------------------------------------------------------------
 # Collections
