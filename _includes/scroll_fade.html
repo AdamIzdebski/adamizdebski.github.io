@@ -1,0 +1,23 @@
+<script>
+  (function () {
+    function setup(box) {
+      var items = box.querySelectorAll(box.dataset.scrollItem);
+      var n = parseInt(box.dataset.scrollVisible, 10);
+      if (items.length <= n) return;
+      box.classList.add('scroll-fade');
+      function fit() {
+        box.style.maxHeight = (items[n].getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop) + 'px';
+        edge();
+      }
+      function edge() {
+        box.classList.toggle('at-end', box.scrollTop + box.clientHeight >= box.scrollHeight - 2);
+      }
+      box.addEventListener('scroll', edge);
+      window.addEventListener('resize', fit);
+      fit();
+    }
+    window.addEventListener('load', function () {
+      document.querySelectorAll('[data-scroll-visible]').forEach(setup);
+    });
+  })();
+</script>

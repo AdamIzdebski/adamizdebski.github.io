@@ -181,7 +181,15 @@ blockquote {
 }
 
 .profile.float-right {
-  margin-left: 2.5rem;
+  margin-left: 0;
+}
+
+@media (max-width: 575.98px) {
+  .profile img {
+    max-width: 70%;
+    display: block;
+    margin: 0 auto 1rem;
+  }
 }
 
 .profile.float-left {
@@ -189,6 +197,10 @@ blockquote {
 }
 
 @media (min-width: 576px) {
+  .profile.float-right {
+    margin-left: 2.5rem;
+  }
+
   .profile {
     width: 30%;
 
@@ -356,7 +368,7 @@ blockquote {
   text-align: center;
 
   .contact-icons {
-    font-size: 4rem;
+    font-size: 2.25rem;
 
     a {
       i::before {
@@ -1060,5 +1072,27 @@ nav[data-toggle="toc"] {
     font-size: 0.875rem;
     margin-bottom: 0;
     padding-top: 0.5rem;
+  }
+}
+
+// Layout polish
+body {
+  font-weight: 400;
+}
+
+.news table th[scope="row"] {
+  white-space: nowrap;
+  width: 5.5rem;
+  font-weight: 500;
+}
+
+.scroll-fade {
+  overflow-y: auto;
+  -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+
+  &.at-end {
+    -webkit-mask-image: none;
+    mask-image: none;
   }
 }
