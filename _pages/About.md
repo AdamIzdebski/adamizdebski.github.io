@@ -16,7 +16,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I am a **Health AI Fellow** at [Helmholtz Munich](https://www.helmholtz-munich.de/en/aih), leading an independent research program on AI for phenotypic drug discovery, with a focus on antimicrobial peptides and antifibrotic therapeutics. At the same time, I am part of [DermaRevive](https://www.linkedin.com/feed/update/urn:li:activity:7516236018740772864/), a project funded by **GO-Bio initial** (BMBF/BMFTR) that develops a novel class of antifibrotics for dermal fibrosis.
+I am a [Health AI Fellow](https://www.helmholtz-munich.de/en/aih) at Helmholtz Munich, leading an independent research program on AI for phenotypic drug discovery, with a focus on antimicrobial peptides and antifibrotic therapeutics. At the same time, I am part of [DermaRevive](https://www.linkedin.com/feed/update/urn:li:activity:7516236018740772864/), a project funded by **GO-Bio initial** (BMBF/BMFTR) that develops a novel class of antifibrotics for dermal fibrosis.
 
 I did my PhD in Computer Science at the **Technical University of Munich** and **Helmholtz Munich**, starting at the University of Warsaw, under the supervision of [Ewa Szczurek](https://ewaszczureklab.mimuw.edu.pl/) and Julien Gagneur, with a thesis on *Joint Generative-Predictive Chemical Language Modeling for Efficient Molecular Design*. Along the way I was a visiting researcher at Northwestern University (Feinberg School of Medicine) and Eindhoven University of Technology with [Jakub Tomczak](https://jmtomczak.github.io/).
 
